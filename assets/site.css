@@ -218,7 +218,7 @@ footer{background:var(--ink);color:#AFC0D3;border-top:1px solid var(--rule-dark)
 .programs img{display:block;height:60px;width:auto;border-radius:4px}
 
 /* responsive */
-@media (max-width:1240px){
+@media (max-width:1120px){
   .nav-links{display:none}
   .menu-btn{display:block;margin-left:12px}
 }
@@ -260,9 +260,11 @@ footer{background:var(--ink);color:#AFC0D3;border-top:1px solid var(--rule-dark)
   .founder-grid{grid-template-columns:1fr;gap:24px}
   .avatar{width:84px;height:84px;font-size:30px}
 }
-.mobile{display:none;gap:4px;padding:8px 20px 18px;background:var(--ink);border-bottom:1px solid var(--rule-dark)}
-.mobile a{color:#C4CDD8;text-decoration:none;padding:10px 0;font-weight:500}
-.mobile .btn{justify-content:center;margin-top:8px;color:var(--ink)}
+.mobile{display:none;gap:0;padding:6px 20px 18px;background:var(--ink);border-bottom:1px solid var(--rule-dark);max-height:calc(100vh - 64px);overflow-y:auto}
+.mobile .m-label{font:600 11.5px var(--body);letter-spacing:.09em;text-transform:uppercase;color:#7D8CA0;margin:14px 0 2px}
+.mobile .m-label:first-child{margin-top:6px}
+.mobile a{color:#C4CDD8;text-decoration:none;padding:7px 0;font-weight:500;font-size:16px}
+.mobile .btn{justify-content:center;margin-top:16px;padding-top:12px;padding-bottom:12px;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .row,.stamp{transition:none}
