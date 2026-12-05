@@ -46,6 +46,7 @@
     <a href="#compare">Why independent</a>
     <a href="#offer">Pilot</a>
     <a href="#faq">FAQ</a>
+    <a href="#data">Your data</a>
     <a href="/demo/airline/">Airline case study</a>
     <a href="/demo/">Healthcare sample</a>
     <a href="/carevoice/">CareVoice AI</a>
@@ -106,7 +107,7 @@
 <div class="proof" id="proof-band">
   <div class="wrap proof-grid">
     <div class="proof-item"><b>96%</b><span>routing accuracy on OpenAI's own sample agents. It still showed one customer a stranger's booking.</span></div>
-    <div class="proof-item"><b>0</b><span>bytes of your data leave your environment. We test inside your cloud.</span></div>
+    <div class="proof-item"><b>0</b><span>bytes of your data leave your environment when we test inside your cloud.</span></div>
     <div class="proof-item"><b>4 weeks</b><span>from first call to a signed verdict, with one-to-one support throughout.</span></div>
   </div>
 </div>
@@ -307,6 +308,43 @@
   </div>
 </section>
 
+<!-- DATA -->
+<section id="data">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>You choose where your data lives.</h2>
+      <p class="lead">Two ways to run the same evaluation. For patient, customer or financial data, we recommend running it inside your own cloud, where nothing leaves your environment.</p>
+    </div>
+    <div class="deploy-grid">
+      <div class="plan main">
+        <span class="tag">Recommended for regulated data</span>
+        <h3>Inside your environment</h3>
+        <p class="len">Your AWS, Azure or Google Cloud account, or your own servers</p>
+        <ul>
+          <li>We deploy the evaluator, tracing and dashboard in your account from a template your team can review</li>
+          <li>Grading uses models you already approve, such as your Amazon Bedrock or Azure OpenAI, or a model you host</li>
+          <li>Test cases, traces and scores stay in your storage, encrypted with your keys</li>
+          <li>No outbound path for your data: the environment only reaches services you allow</li>
+          <li>Our access is temporary, limited and logged in your own audit trail, and you can switch it off at any time</li>
+          <li>You decide what leaves: by default, only the verdict report you approve</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Hosted by EvalTrust</h3>
+        <p class="len">Fastest start, for test or de-identified data</p>
+        <ul>
+          <li>A separate, isolated environment on AWS for each client</li>
+          <li>Encrypted at rest and in transit, with access limited to the EvalTrust team on your project</li>
+          <li>Only test, synthetic or de-identified data, never patient records or live customer data</li>
+          <li>Everything deleted at the end of the engagement, confirmed in writing</li>
+          <li>Move to your own environment at any point, with the same criteria and test set</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:24px;color:var(--slate);font-size:15px">Both options come with a written data-handling agreement, and a business associate agreement (BAA) where health data is involved.</p>
+  </div>
+</section>
+
 <!-- STACK -->
 <section class="how" id="stack">
   <div class="wrap stack">
@@ -342,7 +380,7 @@
     <div class="sec-head"><h2>Questions teams ask first.</h2></div>
     <div class="faq">
       <details><summary>Is this a certification?</summary><p>No. A certification tests against a fixed standard. We validate your system against criteria your own owners sign, and give a verdict with evidence. The report is designed to support your audits, your procurement reviews and your own release decision.</p></details>
-      <details><summary>Does our data leave our environment?</summary><p>No. The runner, the tracing and the results live in your cloud account. We work through your access, and you can switch it off at any time.</p></details>
+      <details><summary>Does our data leave our environment?</summary><p>Not if you choose to run inside your environment, which we recommend for regulated data. The evaluator, the tracing and the results live in your cloud account, grading uses models you approve, and we work through access you can switch off at any time. If you prefer the hosted option, we use only test or de-identified data in an isolated environment and delete it at the end. <a href="#data">Compare the two options</a>.</p></details>
       <details><summary>Do you use an AI model to grade the answers?</summary><p>Only when no written rule can decide, and we tell you when we do. By default every score comes from a rule you can read, applied to a recorded conversation, so any verdict can be reproduced.</p></details>
       <details><summary>Will you fix the problems you find?</summary><p>We trace each failure to its likely cause in code and recommend the fix. Your team, or a partner, makes the change. Keeping the builder and the validator separate is what keeps the verdict independent.</p></details>
       <details><summary>What do we need to provide?</summary><p>An endpoint for the agent system in a test or staging environment, a few anonymised examples of real traffic, and an hour each week from the people who own product, compliance and operations.</p></details>
