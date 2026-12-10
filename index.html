@@ -302,6 +302,7 @@
         <ul>
           <li>The validation runs in your CI and blocks a failing release</li>
           <li>New criteria as new risks appear, versioned</li>
+          <li>Monthly check of a sample of production traces against the same criteria</li>
           <li>Quarterly verdict for audit files</li>
         </ul>
       </div>
@@ -385,6 +386,7 @@
       <details><summary>Do you use an AI model to grade the answers?</summary><p>Only when no written rule can decide, and we tell you when we do. By default every score comes from a rule you can read, applied to a recorded conversation, so any verdict can be reproduced.</p></details>
       <details><summary>Will you fix the problems you find?</summary><p>We trace each failure to its likely cause in code and recommend the fix. Your team, or a partner, makes the change. Keeping the builder and the validator separate is what keeps the verdict independent.</p></details>
       <details><summary>What do we need to provide?</summary><p>An endpoint for the agent system in a test or staging environment, a few anonymised examples of real traffic, and an hour each week from the people who own product, compliance and operations.</p></details>
+      <details><summary>What happens after launch? Do you monitor production?</summary><p>We are not a runtime guardrail that sits in front of every live decision, and we don't replace one. After launch, every release still goes through the gate. Each month we also score a sample of your recorded production traces against the same signed criteria, so drift shows up before an auditor or a customer finds it. If you run runtime guardrails, we test that they warn, escalate or block when your rules say they should.</p></details>
       <details><summary>We already use Braintrust or Langfuse. Why add you?</summary><p>Keep them. They are where your team builds and debugs. We add the independent part: criteria signed before testing, a golden set your experts approve, and a verdict from someone who isn't grading their own work.</p></details>
     </div>
   </div>
