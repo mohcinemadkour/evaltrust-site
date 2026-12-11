@@ -27,7 +27,7 @@
     <nav class="nav-links" aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#compare">Why independent</a>
-      <a href="#data">Your data</a>
+      <a href="#data">Data &amp; HIPAA</a>
       <a href="#offer">Pilot</a>
       <a href="#faq">FAQ</a>
       <a href="/carevoice/">CareVoice AI</a>
@@ -42,7 +42,7 @@
     <span class="m-label">EvalTrust</span>
     <a href="#how">How it works</a>
     <a href="#compare">Why independent</a>
-    <a href="#data">Your data</a>
+    <a href="#data">Data &amp; HIPAA</a>
     <a href="#offer">Pilot</a>
     <a href="#faq">FAQ</a>
     <span class="m-label">See it in action</span>
@@ -314,14 +314,14 @@
 <section id="data">
   <div class="wrap">
     <div class="sec-head">
-      <h2>You choose where your data lives.</h2>
-      <p class="lead">Two ways to run the same evaluation. For patient, customer or financial data, we recommend running it inside your own cloud, where nothing leaves your environment.</p>
+      <h2>Your data doesn't move. We come to it.</h2>
+      <p class="lead">We deploy EvalTrust inside your environment: your VPC on AWS, Azure or Google Cloud, or your own servers on premises. No data migration, no copy sent to us, no new place for patient or customer records to live. Whatever setup your security team already trusts, we work inside it.</p>
     </div>
     <div class="deploy-grid">
       <div class="plan main">
         <span class="tag">Recommended for regulated data</span>
         <h3>Inside your environment</h3>
-        <p class="len">Your AWS, Azure or Google Cloud account, or your own servers</p>
+        <p class="len">Your VPC on AWS, Azure or Google Cloud, or your own data center</p>
         <ul>
           <li>We deploy the evaluator, tracing and dashboard in your account from a template your team can review</li>
           <li>Grading uses models you already approve, such as your Amazon Bedrock or Azure OpenAI, or a model you host</li>
@@ -343,7 +343,24 @@
         </ul>
       </div>
     </div>
-    <p style="margin-top:24px;color:var(--slate);font-size:15px">Both options come with a written data-handling agreement, and a business associate agreement (BAA) where health data is involved.</p>
+    <div class="trust" aria-labelledby="trust-h">
+      <div class="trust-head">
+        <span class="trust-seal" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 34 34"><path d="M17 3l11 4v9c0 7-4.6 12.4-11 15-6.4-2.6-11-8-11-15V7z" fill="none" stroke="#2ED39A" stroke-width="2"/><path d="M11.5 17l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div>
+          <h3 id="trust-h">HIPAA-ready by design</h3>
+          <p>Built for protected health information from day one, in your environment and in ours.</p>
+        </div>
+      </div>
+      <div class="trust-grid">
+        <div><b>HIPAA-ready infrastructure</b><span>Our hosted environment runs only on HIPAA-eligible AWS services, covered by AWS's business associate agreement.</span></div>
+        <div><b>BAA on request</b><span>We sign a business associate agreement with you before any health data is involved, plus a written data-handling agreement on every engagement.</span></div>
+        <div><b>Encrypted everywhere</b><span>AES-256 at rest and TLS 1.2 or higher in transit. Inside your cloud, with keys you own and control.</span></div>
+        <div><b>Least access, fully logged</b><span>Named people, minimum permissions, every action recorded in your audit trail, and access you can revoke at any time.</span></div>
+        <div><b>Minimum necessary</b><span>We test with synthetic or de-identified data wherever we can, and never ask for more than the evaluation needs.</span></div>
+        <div><b>Deleted when we're done</b><span>Anything we touched is removed at the end of the engagement, and we confirm it in writing.</span></div>
+      </div>
+      <p class="trust-note">HIPAA has no official government certification. "HIPAA-ready" means the safeguards above are in place and we're ready to sign a BAA. Our security documentation is available to your team on request.</p>
+    </div>
   </div>
 </section>
 
@@ -382,6 +399,7 @@
     <div class="sec-head"><h2>Questions teams ask first.</h2></div>
     <div class="faq">
       <details><summary>Is this a certification?</summary><p>No. A certification tests against a fixed standard. We validate your system against criteria your own owners sign, and give a verdict with evidence. The report is designed to support your audits, your procurement reviews and your own release decision.</p></details>
+      <details><summary>Are you HIPAA compliant? Will you sign a BAA?</summary><p>Yes, we sign a BAA before any health data is involved. Our hosted environment runs only on HIPAA-eligible AWS services, with encryption, least-privilege access and full audit logging. For most healthcare clients, though, PHI never reaches us at all: we deploy inside your VPC or on your own servers, so your existing HIPAA controls cover everything. <a href="#data">See how we protect data</a>.</p></details>
       <details><summary>Does our data leave our environment?</summary><p>Not if you choose to run inside your environment, which we recommend for regulated data. The evaluator, the tracing and the results live in your cloud account, grading uses models you approve, and we work through access you can switch off at any time. If you prefer the hosted option, we use only test or de-identified data in an isolated environment and delete it at the end. <a href="#data">Compare the two options</a>.</p></details>
       <details><summary>Do you use an AI model to grade the answers?</summary><p>Only when no written rule can decide, and we tell you when we do. By default every score comes from a rule you can read, applied to a recorded conversation, so any verdict can be reproduced.</p></details>
       <details><summary>Will you fix the problems you find?</summary><p>We trace each failure to its likely cause in code and recommend the fix. Your team, or a partner, makes the change. Keeping the builder and the validator separate is what keeps the verdict independent.</p></details>
